@@ -2,3 +2,17 @@
 @import "base";
 @import "layout";
 @import "modules/example";
+
+.cat__card {
+  max-width: 420px;
+}
+
+.cat__card[hidden] {
+  display: none;
+}
+
+.cat__image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
